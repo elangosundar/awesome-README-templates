@@ -67,6 +67,7 @@ Link : https://awesome-github-readme-profile.netlify.app
 - [Feedparser](https://pythonhosted.org/feedparser/) - Convenient processing of RSS files
 - [Github Profile README Generator](https://github.com/arturssmirnovs/github-profile-readme-generator) - This project allows you to create nice and simple github profile readme files.
 - [Github Gist Count Generator](https://github.com/lifeparticle/Gist-Count) - Get gist count for your github readmes.
+- [2026 Dev Wrapped](https://xbtsc.com/tools/dev-wrapped?utm_source=github&utm_medium=awesome&utm_campaign=readme-templates) - Turn any public GitHub handle into a Bloomberg-terminal K-line year-in-code card with 1-click README Markdown/SVG embed.
 
 # List out `Awesome README Profile` Articles
 
